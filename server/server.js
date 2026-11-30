@@ -11,9 +11,9 @@ app.use(express.json());
 
 // 1. Configure Cloudinary
 cloudinary.config({
-  cloud_name: process.env.CLOUDINARY_CLOUD_NAME || 'szxjspdt',
-  api_key: process.env.CLOUDINARY_API_KEY || '492216814148291',
-  api_secret: process.env.CLOUDINARY_API_SECRET || 'ePrYB9jQcxgQ1OAnDorCz7AM0IE'
+  cloud_name: process.env.CLOUDINARY_CLOUD_NAME || 'UPDATEYOURCLOUDNAME',
+  api_key: process.env.CLOUDINARY_API_KEY || 'UPDATEAPIKEY',
+  api_secret: process.env.CLOUDINARY_API_SECRET || 'UPDATEAPISECRET'
 });
 
 // 2. Configure Multer (Memory Storage, Max 5MB)
